@@ -1,0 +1,244 @@
+{
+  "notes": [
+    {
+      "id": "a2fbaec6-7d91-4cab-b15d-d666dfa9e727",
+      "patientId": "patient-synth-001",
+      "visitId": "c49f6ea5-a7f9-4755-b9a8-52eb699de954",
+      "createdAt": "2026-05-23T06:22:11.237Z",
+      "updatedAt": "2026-05-23T06:22:11.237Z",
+      "finalizedByRole": "doctor",
+      "aiAssisted": true,
+      "sourceDraftId": "17d4dda0-cd65-4bea-a9ff-2d8b1761ee27",
+      "transcript": "Doctor: Good morning. How have you been since your last follow-up?\nPatient: My blood pressure readings at home have been a little high this week, usually around 148 over 92, and I have felt lightheaded a few times when I stand up too quickly.",
+      "soap": {
+        "subjective": "Patient reports intermittent dizziness over the past week, worse when standing quickly, along with inconsistent home blood pressure monitoring and some fatigue. She denies chest pain, syncope, or recent medication changes.",
+        "objective": "Synthetic transcript suggests elevated home blood pressure readings, no acute distress described, and medication adherence is generally good though lifestyle adherence may be variable. No formal vitals or exam findings were supplied in the transcript.",
+        "assessment": "Hypertension remains suboptimally controlled. Dizziness may be related to blood pressure fluctuations, hydration status, or less likely medication effect. Diabetes and hyperlipidemia remain chronic comorbidities requiring continued follow-up.",
+        "plan": "Review blood pressure log, reinforce hydration and slow position changes, continue current medications pending clinician judgment, consider orthostatic vitals and labs if symptoms persist, and arrange close follow-up for hypertension management. Clinician reviewed and will recheck orthostatic vitals next visit."
+      }
+    },
+    {
+      "id": "33b7f6cd-67c7-4ca2-a30a-658cba1fa9f1",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "createdAt": "2026-05-23T06:34:21.144Z",
+      "updatedAt": "2026-05-23T06:34:21.144Z",
+      "finalizedByRole": "doctor",
+      "aiAssisted": true,
+      "sourceDraftId": "60e5d8a0-4d85-44e4-8b96-a7d2ce09236c",
+      "transcript": "Doctor: Good morning. How have you been since your last follow-up?\nPatient: My blood pressure readings at home have been a little high this week, usually around 148 over 92, and I have felt lightheaded a few times when I stand up too quickly.",
+      "soap": {
+        "subjective": "Patient reports intermittent dizziness over the past week, worse when standing quickly, along with inconsistent home blood pressure monitoring and some fatigue. She denies chest pain, syncope, or recent medication changes.",
+        "objective": "Synthetic transcript suggests elevated home blood pressure readings, no acute distress described, and medication adherence is generally good though lifestyle adherence may be variable. No formal vitals or exam findings were supplied in the transcript.",
+        "assessment": "Hypertension remains suboptimally controlled. Dizziness may be related to blood pressure fluctuations, hydration status, or less likely medication effect. Diabetes and hyperlipidemia remain chronic comorbidities requiring continued follow-up.",
+        "plan": "Review blood pressure log, reinforce hydration and slow position changes, continue current medications pending clinician judgment, consider orthostatic vitals and labs if symptoms persist, and arrange close follow-up for hypertension management."
+      }
+    },
+    {
+      "id": "1f02a0ef-891d-472c-a25b-ecec511e75b0",
+      "patientId": "patient-synth-001",
+      "visitId": "69193b18-3e03-4537-8686-5477d596af80",
+      "createdAt": "2026-05-23T06:40:50.101Z",
+      "updatedAt": "2026-05-23T06:40:50.101Z",
+      "finalizedByRole": "doctor",
+      "aiAssisted": true,
+      "sourceDraftId": "64b1fbfa-86bd-411a-b87c-5767bee4a1bf",
+      "transcript": "Doctor: Good morning. How have you been since your last follow-up?\nPatient: I am getting Diarrhea from last two days",
+      "soap": {
+        "subjective": "not feeling well",
+        "objective": "Synthetic transcript suggests elevated home blood pressure readings, no acute distress described, and medication adherence is generally good though lifestyle adherence may be variable. No formal vitals or exam findings were supplied in the transcript.",
+        "assessment": "Hypertension remains suboptimally controlled. Dizziness may be related to blood pressure fluctuations, hydration status, or less likely medication effect. Diabetes and hyperlipidemia remain chronic comorbidities requiring continued follow-up.",
+        "plan": "Review blood pressure log, reinforce hydration and slow position changes, continue current medications pending clinician judgment, consider orthostatic vitals and labs if symptoms persist, and arrange close follow-up for hypertension management."
+      }
+    },
+    {
+      "id": "d6539138-6fd4-43a2-9616-1e32fd407554",
+      "patientId": "patient-synth-001",
+      "visitId": "4b59841b-a6e1-482a-bdd4-54b46f7d56cd",
+      "createdAt": "2026-05-23T09:18:38.412Z",
+      "updatedAt": "2026-05-23T09:18:38.412Z",
+      "finalizedByRole": "doctor",
+      "aiAssisted": true,
+      "sourceDraftId": "48c00879-a0be-4bc6-8b74-f2a47e4ed213",
+      "transcript": "Doctor: Good morning. How have you been since your last follow-up?\nPatient: My blood pressure readings at home have been a little high this week, usually around 148 over 92, and I have felt lightheaded a few times when I stand up too quickly.",
+      "soap": {
+        "subjective": "Patient reports intermittent dizziness over the past week, worse when standing quickly, along with inconsistent home blood pressure monitoring and some fatigue. She denies chest pain, syncope, or recent medication changes.",
+        "objective": "Synthetic transcript suggests elevated home blood pressure readings, no acute distress described, and medication adherence is generally good though lifestyle adherence may be variable. No formal vitals or exam findings were supplied in the transcript.",
+        "assessment": "Hypertension remains suboptimally controlled. Dizziness may be related to blood pressure fluctuations, hydration status, or less likely medication effect. Diabetes and hyperlipidemia remain chronic comorbidities requiring continued follow-up.",
+        "plan": "Review blood pressure log, reinforce hydration and slow position changes, continue current medications pending clinician judgment, consider orthostatic vitals and labs if symptoms persist, and arrange close follow-up for hypertension management."
+      }
+    }
+  ],
+  "auditEvents": [
+    {
+      "eventId": "eb724534-7922-43fd-9649-f7ed3185aaeb",
+      "timestamp": "2026-05-23T06:32:16.957Z",
+      "eventType": "AI_DRAFT_GENERATED",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "AI draft generated using mock:synthetic-fallback."
+    },
+    {
+      "eventId": "2ce33d93-47b6-437d-9989-ba59b645cdd9",
+      "timestamp": "2026-05-23T06:33:54.995Z",
+      "eventType": "UNAUTHORIZED_ACCESS_ATTEMPT",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "non-clinical",
+      "successFailure": "failure",
+      "shortDescription": "Non-clinical user attempted to discard a clinical draft."
+    },
+    {
+      "eventId": "bc139eb9-0bd4-424d-8486-474ba4dcca8a",
+      "timestamp": "2026-05-23T06:33:55.641Z",
+      "eventType": "UNAUTHORIZED_ACCESS_ATTEMPT",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "non-clinical",
+      "successFailure": "failure",
+      "shortDescription": "Non-clinical user attempted to discard a clinical draft."
+    },
+    {
+      "eventId": "9be82e8e-3c4e-4cf8-af61-8f13b2dc55f5",
+      "timestamp": "2026-05-23T06:33:55.808Z",
+      "eventType": "UNAUTHORIZED_ACCESS_ATTEMPT",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "non-clinical",
+      "successFailure": "failure",
+      "shortDescription": "Non-clinical user attempted to discard a clinical draft."
+    },
+    {
+      "eventId": "6fe73f6a-e14d-49ef-be80-35b8b6c12359",
+      "timestamp": "2026-05-23T06:33:55.973Z",
+      "eventType": "UNAUTHORIZED_ACCESS_ATTEMPT",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "non-clinical",
+      "successFailure": "failure",
+      "shortDescription": "Non-clinical user attempted to discard a clinical draft."
+    },
+    {
+      "eventId": "dbfce1f7-3091-47ec-ab6d-e5d261cb411f",
+      "timestamp": "2026-05-23T06:33:57.158Z",
+      "eventType": "UNAUTHORIZED_ACCESS_ATTEMPT",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "non-clinical",
+      "successFailure": "failure",
+      "shortDescription": "Non-clinical user attempted to discard a clinical draft."
+    },
+    {
+      "eventId": "4b8bd699-2894-4445-832e-6978190278bb",
+      "timestamp": "2026-05-23T06:33:59.291Z",
+      "eventType": "UNAUTHORIZED_ACCESS_ATTEMPT",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "non-clinical",
+      "successFailure": "failure",
+      "shortDescription": "Non-clinical user attempted to discard a clinical draft."
+    },
+    {
+      "eventId": "933ecfec-b518-41dc-ab97-3932dfbeb3ea",
+      "timestamp": "2026-05-23T06:34:21.147Z",
+      "eventType": "FINAL_NOTE_SAVED",
+      "patientId": "patient-synth-001",
+      "visitId": "8b7ea3b2-66bf-488b-86cd-10f7a56dc218",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "Clinician finalized and saved a visit note."
+    },
+    {
+      "eventId": "d71cedd6-6f34-4638-a106-fb282164a6d9",
+      "timestamp": "2026-05-23T06:36:04.381Z",
+      "eventType": "AI_DRAFT_GENERATED",
+      "patientId": "patient-synth-001",
+      "visitId": "69193b18-3e03-4537-8686-5477d596af80",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "AI draft generated using mock:synthetic-fallback."
+    },
+    {
+      "eventId": "a7ca049d-2a0f-4373-b379-27a798dfd38e",
+      "timestamp": "2026-05-23T06:40:50.105Z",
+      "eventType": "FINAL_NOTE_SAVED",
+      "patientId": "patient-synth-001",
+      "visitId": "69193b18-3e03-4537-8686-5477d596af80",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "Clinician finalized and saved a visit note."
+    },
+    {
+      "eventId": "93c1b452-724e-4ca6-8953-3a16dc7405a5",
+      "timestamp": "2026-05-23T09:16:37.741Z",
+      "eventType": "AI_DRAFT_GENERATED",
+      "patientId": "patient-synth-001",
+      "visitId": "4b59841b-a6e1-482a-bdd4-54b46f7d56cd",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "AI draft generated using mock:synthetic-fallback."
+    },
+    {
+      "eventId": "5b360e59-0d41-41d4-b78f-f91c767c7cd2",
+      "timestamp": "2026-05-23T09:18:38.415Z",
+      "eventType": "FINAL_NOTE_SAVED",
+      "patientId": "patient-synth-001",
+      "visitId": "4b59841b-a6e1-482a-bdd4-54b46f7d56cd",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "Clinician finalized and saved a visit note."
+    },
+    {
+      "eventId": "a1000c6b-8f65-4651-9631-883f253d63b0",
+      "timestamp": "2026-05-23T09:24:57.951Z",
+      "eventType": "AI_GENERATION_FAILURE",
+      "patientId": "patient-synth-001",
+      "visitId": "b0895225-9ad0-4218-beb7-9596e5113e78",
+      "userRole": "doctor",
+      "successFailure": "failure",
+      "shortDescription": "AI draft generation failed or returned malformed content."
+    },
+    {
+      "eventId": "e8f44024-52c1-4e86-87a9-3f159fae4868",
+      "timestamp": "2026-05-23T09:26:03.919Z",
+      "eventType": "AI_GENERATION_FAILURE",
+      "patientId": "patient-synth-001",
+      "visitId": "4e37a061-4ef5-4c4b-b661-5490336b39b3",
+      "userRole": "doctor",
+      "successFailure": "failure",
+      "shortDescription": "AI draft generation failed or returned malformed content."
+    },
+    {
+      "eventId": "8fe2167c-8886-4c9a-9098-6e77eb22490a",
+      "timestamp": "2026-05-23T09:26:14.877Z",
+      "eventType": "AI_GENERATION_FAILURE",
+      "patientId": "patient-synth-001",
+      "visitId": "5bef72ff-4796-4c12-8357-850bbc1db5cb",
+      "userRole": "doctor",
+      "successFailure": "failure",
+      "shortDescription": "AI draft generation failed or returned malformed content."
+    },
+    {
+      "eventId": "4ffb9d5a-ad7a-4c81-84b4-db52c79e3592",
+      "timestamp": "2026-05-23T09:30:29.112Z",
+      "eventType": "AI_DRAFT_GENERATED",
+      "patientId": "patient-synth-001",
+      "visitId": "ba04a90a-0fcd-46eb-adb8-f73c4f0222bf",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "AI draft generated using mock:synthetic-fallback."
+    },
+    {
+      "eventId": "34351124-c1c4-4f41-863b-dfb49c92cc0a",
+      "timestamp": "2026-05-23T09:31:02.439Z",
+      "eventType": "AI_DRAFT_GENERATED",
+      "patientId": "patient-synth-001",
+      "visitId": "4e0a3c77-7fa7-48be-81df-6f9bec12a319",
+      "userRole": "doctor",
+      "successFailure": "success",
+      "shortDescription": "AI draft generated using mock:synthetic-fallback."
+    }
+  ]
+}
